@@ -1,0 +1,5 @@
+homepage: "https://meetpaperkite.com/"
+documentation: "https://github.com/meetpaperkite/gtm-template#readme"
+versions:
+  - sha: e5353c11bf745daae87dd28c4103bd26cea91c37
+    changeNotes: "First release"
